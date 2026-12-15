@@ -1,8 +1,1 @@
-# app-ads.txt for Top Status and Learn Language for Free
-# AdMob is not live yet. Replace the line below with the real
-# line from your AdMob account when ads are switched on.
-# Example: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-
-
-
-
+google.com, pub-4078554788688163, DIRECT, f08c47fec0942fa0
